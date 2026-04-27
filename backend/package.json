@@ -3,11 +3,10 @@
   "version": "1.0.0",
   "description": "CertPath API with NestJS, MongoDB, JWT Auth",
   "scripts": {
-    "build": "npx nest build",
-    "start": "nest start",
-    "start:dev": "nest start --watch",
-    "start:debug": "nest start --debug --watch",
-    "start:prod": "node dist/main"
+    "build": "node node_modules/@nestjs/cli/bin/nest.js build",
+    "start": "node dist/main",
+    "start:dev": "node node_modules/@nestjs/cli/bin/nest.js start --watch",
+    "start:debug": "node node_modules/@nestjs/cli/bin/nest.js start --debug --watch"
   },
   "dependencies": {
     "@nestjs/common": "^10.3.0",
@@ -40,10 +39,5 @@
     "@types/passport-jwt": "^4.0.0",
     "@types/passport-local": "^1.0.38",
     "typescript": "^5.3.3"
-  },
-  "scripts": {
-  "build": "npx nest build",
-  "start": "nest start",
-  "start:prod": "node dist/main"
-}
+  }
 }
